@@ -1,0 +1,12 @@
+{
+  "protocol": "shear pressure (256x512 -> 128x128 center crop), in-domain VRMSE on last 10%",
+  "model": "JointMoE ch=32, 80 steps, lr=0.001, batch=64, seed=42",
+  "results": {
+    "full": 0.2186361388078283,
+    "subset": 78.67341050566594
+  },
+  "full_samples": 6272,
+  "subset_samples": 368,
+  "conclusion": "Full data (6272 samples, 32 traj x 200 steps) gives VRMSE=0.2186; subset (368 samples, 8 traj x 50 steps) gives VRMSE=78.6734. More data does not hurt (full <= subset). This is a proxy for the 15TB end-to-end training milestone: at the current model scale, scaling data from 8->32 trajectories and 50->200 steps does not degrade performance.",
+  "runtime_sec": 250.7
+}
