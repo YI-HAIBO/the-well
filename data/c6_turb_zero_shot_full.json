@@ -1,0 +1,19 @@
+{
+  "protocol": "shear full (pressure, 32 traj x 200 steps, 256x512) -> turb (density, 8 traj x 101 steps, 128x384)",
+  "model": "JointMoE ch=32, n_experts=2, desc_dim=8, 80 steps, lr=0.001, batch=64",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "results": {
+    "seed0": 0.28578364338734297,
+    "seed1": 0.2868942427178706,
+    "seed2": 0.26649929405745226
+  },
+  "zero_shot_mean": 0.2797257267208886,
+  "baseline_mean_predictor": 0.7832442113672996,
+  "above_baseline": false,
+  "ratio_to_baseline": 0.3571,
+  "runtime_sec": 1160.1
+}
